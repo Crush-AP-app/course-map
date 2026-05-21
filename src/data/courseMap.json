@@ -1,0 +1,782 @@
+{
+  "sections": [
+    { "id": "core", "label": "Core", "color": "#3b82f6", "programIds": ["p1","p2","p3","p4"] },
+    { "id": "graph", "label": "Graph Programs", "color": "#22c55e", "programIds": ["p5","p6","p7","p8","p9","p10"] },
+    { "id": "kinematics", "label": "Kinematics Programs", "color": "#a855f7", "programIds": ["p11","p12","p13"] },
+    { "id": "capstone", "label": "Capstone Programs", "color": "#f97316", "programIds": ["p14","p15","p16","mcq","frq"] }
+  ],
+  "programs": [
+    {
+      "id": "p1",
+      "name": "Change in Position",
+      "sectionId": "core",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p1l1",
+          "name": "Identify initial and final position from a diagram",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p1l2",
+          "name": "Symbols for position and time",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p1l3",
+          "name": "Delta is change in",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p1l4",
+          "name": "Units for position and time",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p1l5",
+          "name": "Calculate Δx from diagram (after identifying initial and final)",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p1l5e1",
+              "name": "Expansion 1 (Presentation): Given xi and xf but no diagram",
+              "addedToReview": false
+            },
+            {
+              "id": "p1l5e2",
+              "name": "Expansion 2 (Inversion): Given Δx and one of xi or xf, calculate the other (still no diagram)",
+              "addedToReview": false
+            }
+          ]
+        },
+        {
+          "id": "p1l6",
+          "name": "Calculate Δx from path information",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Scalars/Vectors",
+      "sectionId": "core",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p2l1",
+          "name": "Distance vs Displacement",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p2l2",
+          "name": "Scalar vs Vector",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p2l3",
+          "name": "Arrow Representation of a Vector",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p2l4",
+          "name": "Positive and Negative Directions",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p2l5",
+          "name": "Vector Addition",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p2l6",
+          "name": "Vector Addition When Perpendicular",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p2l7",
+          "name": "Calculating the Magnitude of the Resultant Vector",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p2l8",
+          "name": "Mixed Practice",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Velocity",
+      "sectionId": "core",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p3l1",
+          "name": "Transforming Speed into Velocity",
+          "addedToReview": true,
+          "notes": "Also ask \"what is the speed\" questions to highlight the difference (similar to the distance vs displacement lesson)",
+          "expansions": []
+        },
+        {
+          "id": "p3l2",
+          "name": "\"v\" and \"Δ\" — Velocity and Change in Velocity",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p3l3",
+          "name": "Units for Velocity",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p3l4",
+          "name": "Calculating Velocity",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p3l4e1",
+              "name": "Expansion 1 (Inversion): Calculate xi, xf or t given v (and the others)",
+              "addedToReview": false
+            },
+            {
+              "id": "p3l4e2",
+              "name": "Expansion 2 (Presentation): Provided \"initial position\" and \"velocity\" instead of \"xi\" or \"v\"",
+              "addedToReview": false
+            },
+            {
+              "id": "p3l4e3",
+              "name": "Expansion 3 (Word Problem): Provided a verbal description of a scenario that includes information about positions, velocity, and time",
+              "addedToReview": true
+            },
+            {
+              "id": "p3l4e4",
+              "name": "Expansion 4 (Symbols): Provided symbols instead of numbers (no word problem). \"Initial position is 4L0\"",
+              "addedToReview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Acceleration",
+      "sectionId": "core",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p4l1",
+          "name": "Identifying Acceleration",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p4l2",
+          "name": "Change of Velocity",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p4l3",
+          "name": "Direction of Acceleration",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p4l4",
+          "name": "Recognizing a as Acceleration",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p4l5",
+          "name": "Units for Acceleration",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p4l6",
+          "name": "Calculating Acceleration",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p4l6e1",
+              "name": "Expansion 1 (Inversion): Calculate vf, vi or t given a",
+              "addedToReview": false
+            },
+            {
+              "id": "p4l6e2",
+              "name": "Expansion 2 (Presentation): Provided \"final velocity\" instead of \"vf\"",
+              "addedToReview": false
+            },
+            {
+              "id": "p4l6e3",
+              "name": "Expansion 3 (Word Problem): Provided a verbal description of a scenario",
+              "addedToReview": true,
+              "notes": "Skipping some things because this is equivalent to the v = v0+at kinematic equation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Dot Diagrams",
+      "sectionId": "graph",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p5l1",
+          "name": "Which is faster?",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p5l2",
+          "name": "Spacing and Acceleration",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p5l3",
+          "name": "Speeding up or Slowing down",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p5l3e1",
+              "name": "Expansion 1 (Matching): Select the graph that matches a verbal description",
+              "addedToReview": true
+            },
+            {
+              "id": "p5l3e2",
+              "name": "Expansion 2 (Sketching): Sketch a graph that matches a verbal description",
+              "addedToReview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "Slope of Position-Time Graph",
+      "sectionId": "graph",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p6l1",
+          "name": "Reading Axis Labels",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p6l2",
+          "name": "Slope of a Position-Time Graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p6l3",
+          "name": "Calculating Velocity from a Position-Time Graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p6l4",
+          "name": "Calculating Average Velocity",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p6l4e1",
+              "name": "Expansion 1 (Presentation): Defining the interval to calculate instantaneous or average velocity (includes questions asking for both)",
+              "addedToReview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Shape of Position-Time Graph",
+      "sectionId": "graph",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p7l1",
+          "name": "Identify direction of motion (pos/neg/zero) from a position-time graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p7l2",
+          "name": "Identify whether moving at a constant velocity or accelerating",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p7l3",
+          "name": "Identify whether speeding up or slowing down based on shape of curve",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p7l3e1",
+              "name": "Expansion 1 (Matching): Select the graph that matches a description",
+              "addedToReview": true
+            },
+            {
+              "id": "p7l3e2",
+              "name": "Expansion 2 (Sketching): Sketch a graph that matches a description",
+              "addedToReview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "Shape of Velocity-Time Graph",
+      "sectionId": "graph",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p8l1",
+          "name": "Identify whether velocity is constant or changing",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p8l2",
+          "name": "Identify whether speeding up or slowing based on sign and slope",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p8l3",
+          "name": "Identify whether direction changes",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p8l3e1",
+              "name": "Expansion 1 (Matching): Select velocity graph that matches description",
+              "addedToReview": false
+            },
+            {
+              "id": "p8l3e2",
+              "name": "Expansion 2 (Sketching): Sketch velocity graph that matches description",
+              "addedToReview": true
+            },
+            {
+              "id": "p8l3e3",
+              "name": "Expansion 3 (Matching): Select/sketch velocity graph that matches position graph",
+              "addedToReview": true
+            },
+            {
+              "id": "p8l3e4",
+              "name": "Expansion 4 (Matching): Select/sketch \"speed\" graph that matches velocity graph",
+              "addedToReview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "Slope and Area of Velocity-Time Graph",
+      "sectionId": "graph",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p9l1",
+          "name": "Slope of a Velocity-Time Graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p9l2",
+          "name": "Calculating Acceleration from a Velocity-Time Graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p9l3",
+          "name": "Calculating Average Acceleration",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p9l3e1",
+              "name": "Expansion 1 (Presentation): Defining the interval to calculate instantaneous or average acceleration (includes questions asking for both)",
+              "addedToReview": true
+            }
+          ]
+        },
+        {
+          "id": "p9l4",
+          "name": "Area under a Velocity-Time Graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p9l5",
+          "name": "Calculating Displacement from a Velocity-Time Graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p9l5e1",
+              "name": "Expansion 1 (Presentation): Defining the interval to calculate displacement",
+              "addedToReview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Acceleration-Time Graph",
+      "sectionId": "graph",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p10l1",
+          "name": "Select acceleration-time graph that matches a velocity-time graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p10l1e1",
+              "name": "Expansion 1 (Sketching): Sketch acceleration graph that matches velocity-time graph",
+              "addedToReview": true
+            },
+            {
+              "id": "p10l1e2",
+              "name": "Expansion 2 (Matching): Select/sketch acceleration graph that matches position graph",
+              "addedToReview": true
+            }
+          ]
+        },
+        {
+          "id": "p10l2",
+          "name": "Area under an Acceleration-Time Graph",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p10l3",
+          "name": "Calculating change in velocity from an Acceleration-Time Graph",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Kinematic Equations",
+      "sectionId": "kinematics",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p11l1",
+          "name": "Kinematic Equation v = v₀ + at",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p11l2",
+          "name": "Kinematic Equation Δx = v₀t + ½at²",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p11l3",
+          "name": "Kinematic Equation vf² = vi² + 2aΔx",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p11l4",
+          "name": "Selecting equation based on given information",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p11l5",
+          "name": "Select + solve a kinematic problem given variables",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p11l5e1",
+              "name": "Expansion 1 (Inversion): Same, but solve for any variable",
+              "addedToReview": false
+            }
+          ]
+        },
+        {
+          "id": "p11l6",
+          "name": "Kinematics Table (convert variable name description into kinematic table, don't solve)",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p11l6e1",
+              "name": "Expansion 1 (Presentation): Same, but variable names instead of symbols (\"displacement\" instead of \"Δx\")",
+              "addedToReview": false
+            },
+            {
+              "id": "p11l6e2",
+              "name": "Expansion 2 (Word Problem): Same but given a word problem",
+              "addedToReview": true
+            },
+            {
+              "id": "p11l6e3",
+              "name": "Expansion 3 (Symbol): Provided symbols instead of numbers (\"displacement is H\")",
+              "addedToReview": false
+            },
+            {
+              "id": "p11l6e4",
+              "name": "Expansion 4 (Symbol+Word): Word problem with symbols instead of numbers",
+              "addedToReview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Freefall",
+      "sectionId": "kinematics",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p12l1",
+          "name": "Identify whether something is in free fall (only under the influence of gravity) (include 2D motion)",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p12l2",
+          "name": "g as symbol, value, direction",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p12l3",
+          "name": "Fact system for scenario of an object thrown upwards and landing at same height (facts: time up = time down, vf = −vi, vtop = 0, Hmax, a = −g)",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p12l3e1",
+              "name": "Expansion 1 (Word Problem): Solve kinematics word problems involving this scenario",
+              "addedToReview": false
+            },
+            {
+              "id": "p12l3e2",
+              "name": "Expansion 2 (Integration/Presentation): Solve word problems involving any 1-d free fall scenario",
+              "addedToReview": true
+            },
+            {
+              "id": "p12l3e3",
+              "name": "Expansion 3 (Symbol+Word): Solve symbolic word problems involving free fall",
+              "addedToReview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Components of 2D Vectors",
+      "sectionId": "kinematics",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p13l1",
+          "name": "Identify visually the perpendicular components of a vector",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p13l2",
+          "name": "Trigonometry review",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p13l3",
+          "name": "Calculating components from magnitude and angle",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p13l3e1",
+              "name": "Expansion 1 (Inversion): Calculating angle from components and/or magnitude",
+              "addedToReview": false
+            },
+            {
+              "id": "p13l3e2",
+              "name": "Expansion 2 (Inversion): Calculate magnitude from one component and angle",
+              "addedToReview": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Projectile Motion",
+      "sectionId": "capstone",
+      "prerequisites": [],
+      "lessons": [
+        {
+          "id": "p14l1",
+          "name": "Identify whether a scenario is projectile motion",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p14l2",
+          "name": "Fact system for scenario where projectile is at an angle on level ground",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p14l3",
+          "name": "Fact system for scenario where projectile is launched from a height",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p14l4",
+          "name": "Fact system about changing the launch angle of a projectile",
+          "addedToReview": true,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p14l5",
+          "name": "For a horizontal launch, the only thing that affects time in air is initial height",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": []
+        },
+        {
+          "id": "p14l6",
+          "name": "2D Kinematics table (transforming projectile problem to table, not solving)",
+          "addedToReview": false,
+          "notes": "",
+          "expansions": [
+            {
+              "id": "p14l6e1",
+              "name": "Expansion (Presentation): solving the problem for horizontal range",
+              "addedToReview": true
+            },
+            {
+              "id": "p14l6e2",
+              "name": "Expansion (Inversion): solving problems given horizontal range",
+              "addedToReview": true
+            },
+            {
+              "id": "p14l6e3",
+              "name": "Expansion (Symbolic): solving symbolically",
+              "addedToReview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Relative Motion",
+      "sectionId": "capstone",
+      "prerequisites": [],
+      "lessons": []
+    },
+    {
+      "id": "p16",
+      "name": "Written Justification",
+      "sectionId": "capstone",
+      "prerequisites": [],
+      "lessons": []
+    },
+    {
+      "id": "mcq",
+      "name": "MCQs",
+      "sectionId": "capstone",
+      "prerequisites": [],
+      "lessons": []
+    },
+    {
+      "id": "frq",
+      "name": "FRQs",
+      "sectionId": "capstone",
+      "prerequisites": [],
+      "lessons": []
+    }
+  ]
+}
