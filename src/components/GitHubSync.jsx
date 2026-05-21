@@ -99,25 +99,48 @@ function DeviceFlowModal({ onSuccess, onClose }) {
     return () => clearInterval(t)
   }, [step])
 
-  // Polling
+  // Polling — recursive setTimeout so each poll waits for the previous to finish
   useEffect(() => {
     if (step !== 'waiting') return
-    const tid = setInterval(async () => {
-      if (!deviceCodeRef.current) return
+    let cancelled = false
+
+    async function poll() {
+      if (cancelled || !deviceCodeRef.current) return
       try {
-        const data = await pollForToken(deviceCodeRef.current, intervalRef.current)
+        const data = await pollForToken(deviceCodeRef.current)
+        if (cancelled) return
+
         if (data.access_token) {
-          clearInterval(tid)
-          const user = await fetchUser(data.access_token)
-          saveAuth({ token: data.access_token, login: user?.login, avatar: user?.avatar_url })
-          onSuccess({ token: data.access_token, login: user?.login, avatar: user?.avatar_url })
+          // fetchUser is best-effort — don't let it block onSuccess
+          const user = await fetchUser(data.access_token).catch(() => null)
+          const auth = { token: data.access_token, login: user?.login ?? 'unknown', avatar: user?.avatar_url }
+          saveAuth(auth)
+          onSuccess(auth)
+          return // done, stop polling
         }
-        // authorization_pending → keep polling; slow_down → increase interval
+
+        if (data.error === 'expired_token' || data.error === 'access_denied') {
+          setError(data.error_description || data.error)
+          setStep('error')
+          return
+        }
+
         if (data.error === 'slow_down') intervalRef.current += 5
-        if (data.error === 'expired_token') setStep('error')
-      } catch (_) {}
-    }, intervalRef.current * 1000)
-    return () => clearInterval(tid)
+        // authorization_pending → keep going
+      } catch (e) {
+        if (cancelled) return
+        setError(e.message || 'Network error while polling')
+        setStep('error')
+        return
+      }
+
+      // Schedule next poll
+      setTimeout(poll, intervalRef.current * 1000)
+    }
+
+    // First poll after one interval (GitHub requires this)
+    const t = setTimeout(poll, intervalRef.current * 1000)
+    return () => { cancelled = true; clearTimeout(t) }
   }, [step, onSuccess])
 
   function copyCode() {
